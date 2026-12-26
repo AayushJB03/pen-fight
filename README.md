@@ -2,7 +2,9 @@
 
 A browser game about the pen fights we had in school. Flick your classmate's pen off the desk, and don't let the teacher catch you holding yours.
 
-![Pen Fight](cover.jpg)
+**[Play it now](https://pen-fight-kappa.vercel.app/)**
+
+![Pen Fight](public/cover.jpg)
 
 - Five classmates to beat, or two players on one screen
 - Three pens that slide, hit and resist differently
