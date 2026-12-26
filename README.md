@@ -32,4 +32,7 @@ Three.js draws the classroom, Rapier runs the physics and Vite packages it. The 
 | `src/scene.js`, `src/sound.js` | The classroom and the noise |
 | `src/main.js` | Input, menus and the flow of a match |
 
-Font: Kalam by Indian Type Foundry (SIL Open Font License).
+
+## Licence
+
+Code: [MIT](LICENSE). The Kalam font, by Indian Type Foundry, keeps its own SIL Open Font License.
