@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pen Fight: Last Bench Edition</title>
+<meta name="description" content="Flick your classmate's pen off the desk before the teacher turns around. A school-days pen fight in your browser.">
+<meta property="og:title" content="Pen Fight: Last Bench Edition">
+<meta property="og:description" content="Flick your classmate's pen off the desk before the teacher turns around.">
+<meta name="theme-color" content="#24463a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23a8692f'/><g transform='rotate(-40 16 16)'><rect x='3' y='13' width='20' height='6' fill='%231f45c4'/><path d='M23 13l7 3-7 3z' fill='%23eee'/></g></svg>">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="A school desk with two pens. Drag back from your pen and release to flick. Keyboard: left and right arrows aim, up and down choose where to hit, hold Space to charge and let go to flick."></canvas>
+
+<div id="hud" hidden>
+  <div class="slip" id="score">
+    <span class="who me"><b id="nameMe">You</b><i id="talliesMe"></i></span>
+    <span class="who rival"><b id="nameRival"></b><i id="talliesRival"></i></span>
+  </div>
+  <div id="teacher" role="status"></div>
+  <button class="icon" id="pause" type="button" aria-label="Pause">II</button>
+</div>
+<p id="msg" role="status" hidden></p>
+<div id="clock" hidden aria-hidden="true"><span></span></div>
+<div id="alarm" aria-hidden="true"></div>
+
+<main id="menu" class="page" hidden>
+  <h1>Pen Fight</h1>
+  <p class="tag">Flick their pen off the desk. Don't let the teacher see.</p>
+  <button class="go" id="start" type="button"></button>
+  <button id="two" type="button">2 players, same screen</button>
+  <h2>Classmates</h2>
+  <div id="ladder"></div>
+  <h2>Your pen</h2>
+  <div id="cases" role="radiogroup" aria-label="Your pen"></div>
+  <div class="row">
+    <button id="how" type="button">How to play</button>
+    <button id="sound" type="button"></button>
+    <button id="motion" type="button"></button>
+  </div>
+</main>
+
+<section id="card" class="page small" role="dialog" aria-labelledby="cardTitle" hidden>
+  <h2 id="cardTitle"></h2>
+  <div id="cardBody"></div>
+  <div id="cardButtons"></div>
+</section>
+
+<p id="loading">Taking attendance…</p>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
